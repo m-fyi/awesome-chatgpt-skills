@@ -50,6 +50,7 @@ The best AI skills, MCP servers and agents for ChatGPT, Codex and Claude, ranked
 - [scrapling](https://github.com/d4vinci/scrapling) — Web scraping with stealth HTTP, real browsers, and Cloudflare bypass. CSS selectors… ⭐71,547
 - [ai-agents-for-beginners](https://github.com/microsoft/ai-agents-for-beginners) — 18 Lessons to Get Started Building AI Agents ⭐70,536
 - [oh-my-openagent](https://github.com/code-yeongyu/oh-my-openagent) — The Best AI Agent Harness - Batteries-Included OpenCode Plugin with Multi-Model… ⭐66,701
+- [ReMynd](https://remyndai.com) — macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Agents
 
